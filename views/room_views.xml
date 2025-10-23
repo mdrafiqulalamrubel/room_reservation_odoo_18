@@ -1,0 +1,31 @@
+<odoo>
+    <record id="view_room_form" model="ir.ui.view">
+        <field name="name">room.form</field>
+        <field name="model">room.reservation.room</field>
+        <field name="arch" type="xml">
+            <form string="Room">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="room_type"/>
+                        <field name="price_per_night"/>
+                        <field name="is_available"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_room_tree" model="ir.ui.view">
+        <field name="name">room.tree</field>
+        <field name="model">room.reservation.room</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="room_type"/>
+                <field name="price_per_night"/>
+                <field name="is_available"/>
+            </tree>
+        </field>
+    </record>
+</odoo>

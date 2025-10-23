@@ -1,0 +1,23 @@
+<odoo>
+    <menuitem id="menu_room_reservation_root" name="Room Reservation"/>
+
+    <menuitem id="menu_room" name="Rooms"
+              parent="menu_room_reservation_root"
+              action="action_room"/>
+
+    <menuitem id="menu_reservation" name="Reservations"
+              parent="menu_room_reservation_root"
+              action="action_reservation"/>
+
+    <record id="action_room" model="ir.actions.act_window">
+        <field name="name">Rooms</field>
+        <field name="res_model">room.reservation.room</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <record id="action_reservation" model="ir.actions.act_window">
+        <field name="name">Reservations</field>
+        <field name="res_model">room.reservation</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+</odoo>
